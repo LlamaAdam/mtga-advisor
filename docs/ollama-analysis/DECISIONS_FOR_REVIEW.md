@@ -308,7 +308,7 @@ by a different assistant (#85 `feat/fp-019-primer-heuristics`, #84
 `codex/windows-desktop-lock-diagnostics`). These three are product or
 policy calls that the engineering fixes cannot make for you.
 
-### R3-D1. Does the FP-018 auto-Protect reversal in PR #85 stand? — [open]
+### R3-D1. Does the FP-018 auto-Protect reversal in PR #85 stand? — [decided 2026-12-20: opt-in `--trust-primer-links`; the report names the cards that would have been protected]
 
 Master's `commander adopt` auto-protected every card the primer's
 card-link embeds name (`future-plans.md` FP-018 table "Don't touch the
@@ -339,7 +339,7 @@ Note either way F-02 (DFC names: card-links carry `Front // Back`, the
 `.dck` carries the front face, so every linked DFC is reported "NOT in
 the list") must be fixed before links can be trusted for anything.
 
-### R3-D2. Can the FP-019 primer knowledge base ship without reproducible provenance? — [open]
+### R3-D2. Can the FP-019 primer knowledge base ship without reproducible provenance? — [decided 2026-12-20: require the harvest sources (or regenerate through the capture lane) before #85 merges]
 
 `data/primer_kb.json` (1,700 lines of structured claims about 40 decks)
 and the heuristics wired into consistency floors, quotas, card-score
@@ -364,7 +364,7 @@ Options:
   the KB `meta` and with the § citations removed from code.
 - **Do not ship the KB**; keep #85's import/legality/test fixes only.
 
-### R3-D3. Which "Change commander" contract survives, #84's or #85's? — [open]
+### R3-D3. Which "Change commander" contract survives, #84's or #85's? — [decided 2026-12-20: keep #85's contract; #84 drops its commander editor commit]
 
 Both PRs add `/api/deck_commander` with different request/response
 contracts, different validation and duplicated top-level `let`s in
@@ -384,7 +384,7 @@ Context: `WINCON_RESEARCH.md` + `WIN_ROUTES_SCOPE.md`. All five are
 design calls the research cannot settle; each has a recommended
 default so a "go with your defaults" answer is enough.
 
-### FP20-D1. Does a resource loop without a recognised outlet count as a route? — [open]
+### FP20-D1. Does a resource loop without a recognised outlet count as a route? — [decided 2026-12-20: (a) report `thin`]
 
 Lumra (31 landfall/land-token loops, no haste or overrun the prototype
 recognises) and Henzie (a Protean Hulk pile) are the live cases.
@@ -393,7 +393,7 @@ says so; (b) `none` — only kills count. **Recommended: (a)**, because
 (b) would tell a pilot with a working Hulk line that they cannot win,
 and the honest state is "the tool cannot see the last step".
 
-### FP20-D2. What is the redundancy bar for `present`? — [open]
+### FP20-D2. What is the redundancy bar for `present`? — [decided 2026-12-20: (b) per-route bars]
 
 The research found every tuned deck carries a backup. Options: (a) one
 global rule, `strength ≥ 2`; (b) per-route bars taken from the
@@ -402,7 +402,7 @@ kill + 1 other route or second kill). **Recommended: (b)** — the routes
 are not commensurable, and (a) would call a single Craterhoof + 30
 tokens `thin`.
 
-### FP20-D3. May `improve` add a route on its own? — [open]
+### FP20-D3. May `improve` add a route on its own? — [decided 2026-12-20: (b) flag only until G2 passes]
 
 Phase 3 proposes a route-add when the verdict is `none`. Options:
 (a) propose and let the sim judge, like any swap; (b) flag only —
@@ -410,7 +410,7 @@ print "no closer detected; candidates: …" and never auto-add.
 **Recommended: (b) until G2 passes on your own decks**, then (a).
 Adding a wincon is the largest identity change a deck can take.
 
-### FP20-D4. Ship a trimmed combos file? — [open]
+### FP20-D4. Ship a trimmed combos file? — [decided 2026-12-20: (a) commit the trimmed combos file]
 
 `data/` is gitignored; the sandbox, CI and a fresh install see only the
 20-entry fallback, so Phase 1 tests and any fresh user get no combo
@@ -421,7 +421,7 @@ the capture lane); (b) keep owner-machine-only via `--refresh`.
 refresh it; Spellbook's terms permit redistribution of the data with
 attribution (verify on your side before merging).
 
-### FP20-D5. Is a stax lock a route? — [open]
+### FP20-D5. Is a stax lock a route? — [decided 2026-12-20: (b) not a route]
 
 Heliod's primer: "You believe silence is a valid win condition." The
 deck still runs Ballista/Triskelion. Options: (a) a tenth route,
@@ -434,24 +434,24 @@ closer is exactly the deck the owner's premise wants flagged.
 
 Context: `BUILD_ASSIST_SCOPE.md`. Each has a recommended default.
 
-### FP21-D1. EDHREC's `POST /api/recs`, or the public per-card JSON pages? — [open]
+### FP21-D1. EDHREC's `POST /api/recs`, or the public per-card JSON pages? — [decided 2026-12-20: the per-card pages]
 
 The Recs page posts `{cards, commanders, name, options}` to an
 undocumented endpoint; the per-card pages (`json.edhrec.com/pages/
 cards/<slug>.json`) carry the same pairwise counts in a captured,
 documented shape. **Recommended: the pages.**
 
-### FP21-D2. CLI first (`commander recs`) or the Build panel first? — [open]
+### FP21-D2. CLI first (`commander recs`) or the Build panel first? — [decided 2026-12-20: CLI first]
 
 **Recommended: CLI first** — offline-testable on captured pages; the
 panel needs `deck_builder` to accept an include list.
 
-### FP21-D3. Cap on card-page fetches per build session? — [open]
+### FP21-D3. Cap on card-page fetches per build session? — [decided 2026-12-20: cap at 40 picks, count shown]
 
 One fetch per picked card, 0.5 s apart, 24 h cache. **Recommended: cap
 at 40 picks per session, count shown.**
 
-### FP21-D4. Does `fit` feed the heuristic advisor? — [open]
+### FP21-D4. Does `fit` feed the heuristic advisor? — [decided 2026-12-20: not until G1 passes]
 
 **Recommended: not until G1 passes** (the top-10 by fit must differ
 from the top-10 by commander inclusion in at least half the corpus).
