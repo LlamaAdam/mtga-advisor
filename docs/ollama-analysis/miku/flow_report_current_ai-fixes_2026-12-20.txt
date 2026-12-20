@@ -1,0 +1,268 @@
+Flow report — Ai(1)-[USER] Miku Current [B3]
+games: 24 (24 complete)   wins: 10   losses: 13   avg own turns: 8.88   source: stock log + Flow lines
+lost because: life total reached 0 x13
+mulligans: 6 game(s); kept hand sizes [6, 7, 7, 7, 7, 6, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 6, 7]
+
+Where it stalls
+  - Turn 3: land drop missed in 3 of 24 game(s) (no land in hand).
+  - Turn 4: land drop missed in 5 of 24 game(s) (no land in hand).
+  - Turn 5: land drop missed in 9 of 24 game(s) (no land in hand).
+  - Stuck on 2 or fewer lands at turn 4 in 1 of 24 game(s) (4.2%).
+  - Stuck on 3 or fewer lands at turn 6 in 1 of 22 game(s) (4.5%).
+  - Stuck on 4 or fewer lands at turn 8 in 2 of 17 game(s) (11.8%).
+  - Dead turns (no land, no spell, no ability): 7 of 213 turns (3.3%).
+  - Clogged hand (3+ spells held, none cast): 31 turn(s); 14 because nothing in hand was affordable.
+  - Mana left unused, average per turn: T8: 2.06, T10: 3.2, T11: 2.14.
+  - Commander first cast on turn 4.05 on average (20 of 24 game(s)).
+  - Held longest while affordable: Shamanic Revelation (39 turns), Heroic Intervention (26 turns), Grand Crescendo (22 turns), Sundering Growth (20 turns), Ghalta and Mavren (17 turns).
+  - Drawn but never cast or played in any game: 5 card(s) — Aetherflux Reservoir, Crested Sunmare, Kwia Vigorbloom, Omnipresence, Seedborn Muse.
+  - Forge's own scripts flag these as badly piloted by its AI: Farseek (Random), Omnipresence (Random), Phyrexian Processor (All), Second Harvest (Random), Yavimaya, Cradle of Growth (Random).
+
+By turn (the deck's own turns)
+  turn games land%  missed(held) lands spells dead%  spent unused hand
+     1    24 100.0         0(0)   1.0   0.38   0.0   0.38   0.38  6.5
+     2    24 100.0         0(0)  2.38   0.71   0.0   1.38   0.58 5.71
+     3    24  87.5         3(0)  3.29   0.75   8.3   2.46   0.67 5.29
+     4    24  79.2         5(0)  4.17   0.96   4.2   3.62   0.67 4.79
+     5    24  62.5         9(0)  4.79   1.25   4.2   4.33    0.5 4.29
+     6    22  59.1         9(0)  5.45   1.05   4.5   4.68   1.05  4.0
+     7    18  38.9        11(0)  5.72   0.89   5.6   5.78    1.0 3.94
+     8    17  35.3        11(0)  6.06   0.94   0.0   5.94   2.06 4.06
+     9    15  46.7         8(0)   6.8   0.93   6.7   6.07   0.93 3.73
+    10    10  30.0         7(0)   7.1    0.8   0.0    5.5    3.2  3.6
+    11     7  85.7         1(0)  8.29    1.0   0.0   6.43   2.14 3.14
+    12     2  50.0         1(0)   8.0    1.0   0.0    8.0    0.0  3.5
+
+First turn each mana value was cast (average over games that cast one)
+  MV1: T3.52 (21g)   MV2: T3.0 (19g)   MV3: T5.2 (15g)   MV4: T3.82 (22g)   MV5: T5.86 (14g)   MV6: T8.0 (6g)   MV7+: T8.67 (6g)
+
+Per game
+  game 1: 9 turns, 9 spells cast, 5 lands played, cards seen 15
+  game 2: 6 turns, 3 spells cast, 6 lands played, cards seen 13
+  game 3: 12 turns, 11 spells cast, 7 lands played, cards seen 17
+  game 4: 11 turns, 10 spells cast, 6 lands played, cards seen 17
+  game 5: 9 turns, 8 spells cast, 5 lands played, cards seen 16
+  game 6: 10 turns, 5 spells cast, 3 lands played, cards seen 16
+  game 7: 6 turns, 5 spells cast, 6 lands played, cards seen 15
+  game 8: 10 turns, 10 spells cast, 7 lands played, cards seen 16
+  game 1: 7 turns, 8 spells cast, 7 lands played, cards seen 13
+  game 2: 11 turns, 15 spells cast, 7 lands played, cards seen 21
+  game 3: 14 turns, 17 spells cast, 9 lands played, cards seen 24
+  game 4: 9 turns, 7 spells cast, 8 lands played, cards seen 19
+  game 5: 11 turns, 8 spells cast, 8 lands played, cards seen 16
+  game 6: 9 turns, 10 spells cast, 7 lands played, cards seen 15
+  game 7: 6 turns, 6 spells cast, 5 lands played, cards seen 13
+  game 8: 6 turns, 6 spells cast, 4 lands played, cards seen 13
+  game 1: 8 turns, 4 spells cast, 4 lands played, cards seen 15
+  game 2: 11 turns, 8 spells cast, 9 lands played, cards seen 19
+  game 3: 11 turns, 10 spells cast, 10 lands played, cards seen 16
+  game 4: 10 turns, 10 spells cast, 8 lands played, cards seen 19
+  game 5: 9 turns, 8 spells cast, 4 lands played, cards seen 15
+  game 6: 5 turns, 5 spells cast, 4 lands played, cards seen 13
+  game 7: 8 turns, 6 spells cast, 4 lands played, cards seen 14
+  game 8: 5 turns, 7 spells cast, 5 lands played, cards seen 10
+
+Clogged turns
+  game 1 turn 1: hand 6 (6 spells), 1 lands — cheapest spell in hand costs 2, only 1 mana available
+  game 1 turn 2: hand 6 (6 spells), 2 lands — 2 mana left unused with a castable spell in hand (pilot held it, or colours did not line up)
+  game 2 turn 1: hand 7 (3 spells), 1 lands — cheapest spell in hand costs 2, only 0 mana available
+  game 2 turn 6: hand 4 (3 spells), 7 lands — 2 mana left unused with a castable spell in hand (pilot held it, or colours did not line up)
+  game 3 turn 1: hand 7 (4 spells), 1 lands — cheapest spell in hand costs 3, only 1 mana available
+  game 3 turn 2: hand 7 (5 spells), 2 lands — cheapest spell in hand costs 3, only 2 mana available
+  game 3 turn 8: hand 3 (3 spells), 8 lands — 2 mana left unused with a castable spell in hand (pilot held it, or colours did not line up)
+  game 5 turn 9: hand 4 (4 spells), 6 lands — 3 mana left unused with a castable spell in hand (pilot held it, or colours did not line up)
+  game 6 turn 1: hand 6 (5 spells), 1 lands — cheapest spell in hand costs 2, only 1 mana available
+  game 6 turn 3: hand 6 (6 spells), 2 lands — 2 mana left unused with a castable spell in hand (pilot held it, or colours did not line up)
+  game 6 turn 5: hand 7 (7 spells), 2 lands — 2 mana left unused with a castable spell in hand (pilot held it, or colours did not line up)
+  game 6 turn 6: hand 7 (7 spells), 2 lands — 2 mana left unused with a castable spell in hand (pilot held it, or colours did not line up)
+  game 6 turn 9: hand 8 (8 spells), 2 lands — 2 mana left unused with a castable spell in hand (pilot held it, or colours did not line up)
+  game 6 turn 10: hand 7 (7 spells), 3 lands — 3 mana left unused with a castable spell in hand (pilot held it, or colours did not line up)
+  game 7 turn 4: hand 4 (3 spells), 4 lands — 3 mana left unused with a castable spell in hand (pilot held it, or colours did not line up)
+  game 8 turn 1: hand 7 (5 spells), 1 lands — cheapest spell in hand costs 2, only 1 mana available
+  game 1 turn 1: hand 7 (5 spells), 1 lands — cheapest spell in hand costs 2, only 1 mana available
+  game 3 turn 7: hand 6 (6 spells), 4 lands — 4 mana left unused with a castable spell in hand (pilot held it, or colours did not line up)
+  game 4 turn 2: hand 6 (4 spells), 2 lands — cheapest spell in hand costs 3, only 2 mana available
+  game 5 turn 1: hand 7 (5 spells), 1 lands — cheapest spell in hand costs 3, only 1 mana available
+  game 5 turn 2: hand 7 (6 spells), 2 lands — 2 mana left unused with a castable spell in hand (pilot held it, or colours did not line up)
+  game 5 turn 3: hand 7 (7 spells), 3 lands — 2 mana left unused with a castable spell in hand (pilot held it, or colours did not line up)
+  game 6 turn 2: hand 6 (3 spells), 2 lands — cheapest spell in hand costs 3, only 2 mana available
+  game 7 turn 1: hand 7 (5 spells), 1 lands — cheapest spell in hand costs 2, only 1 mana available
+  game 1 turn 3: hand 7 (7 spells), 2 lands — 2 mana left unused with a castable spell in hand (pilot held it, or colours did not line up)
+  game 1 turn 4: hand 7 (7 spells), 3 lands — 3 mana left unused with a castable spell in hand (pilot held it, or colours did not line up)
+  game 3 turn 1: hand 7 (4 spells), 1 lands — cheapest spell in hand costs 1, only 0 mana available
+  game 4 turn 10: hand 4 (4 spells), 9 lands — 6 mana left unused with a castable spell in hand (pilot held it, or colours did not line up)
+  game 5 turn 3: hand 5 (5 spells), 4 lands — 3 mana left unused with a castable spell in hand (pilot held it, or colours did not line up)
+  game 5 turn 4: hand 5 (5 spells), 4 lands — cheapest spell in hand costs 4, only 3 mana available
+  game 7 turn 1: hand 6 (4 spells), 1 lands — cheapest spell in hand costs 2, only 1 mana available
+
+Cards (sorted by turns held while affordable; AI = struggle markers / script flag)
+  seen cast  T.seen T.cast held afford uses AI  card
+     9    2    1.11    9.0   73     39    0 -   Shamanic Revelation
+     5    2     3.6    8.5   28     26    0 -   Heroic Intervention
+     4    1     3.0    4.0   24     22    0 -   Grand Crescendo
+     5    4     3.4    7.5   23     20    0 -   Sundering Growth
+     5    1     5.0    8.0   23     17    0 -   Ghalta and Mavren
+     4    3     3.5   6.33   16     16    0 -   Black Panther, Wakandan King
+     4    2     5.5    8.5   19     15    0 !Random Second Harvest
+     4    1    5.25    8.0   18     15    0 -   Bloombrute
+     8    2    4.12    8.0   38     14    0 -   Song of the Worldsoul
+     6    2     2.5    6.0   32     14    1 !All Phyrexian Processor
+     5    4     4.0    8.0   21     14    0 -   Aura Shards
+     5    3     0.2   6.33   35     13    0 -   Mirari's Wake
+     4    2    4.75    8.5   14     13    2 -   Sakura-Tribe Elder
+     5    3     5.2   7.33   13     13    0 -   Halo Fountain
+     6    4     4.5    6.5   18     12    0 -   Growing Ranks
+     3    0    4.67      -   18     12    0 -   Kwia Vigorbloom
+     5    4     2.0    4.5   17     10    4 -   Resplendent Angel
+     3    2    3.33    8.5   17     10    0 -   Valkyrie Harbinger
+     3    2     4.0    7.0   11     10    0 -   Prosperous Innkeeper
+     4    3     5.0    8.0   12      9    0 -   Bramble Sovereign
+     4    2    1.25    3.0   12      9    0 -   Luminarch Ascension
+     1    0     2.0      -   10      8    0 -   Seedborn Muse
+     5    5     1.8    3.6    7      7    4 -   Skullclamp
+     5    5     1.8    3.2    7      7    0 -   Swords to Plowshares
+     5    3     2.4   5.67   21      6    4 -   Shalai, Voice of Plenty
+     5    4     3.6    6.0   13      6    0 -   Anointed Procession
+     3    2    0.67    5.0   12      6    0 -   Akroma's Will
+     3    2    3.67    5.0    8      6    0 -   Lathiel, the Bounteous Dawn
+     3    2     6.0    7.0    6      6    5 -   Idol of Oblivion
+     7    6    3.29   6.17   21      5    0 -   Boon Reflection
+     5    5     3.2    5.4    9      5    0 -   Garruk's Uprising
+     7    6    5.43   6.17    6      5    0 -   Break Down
+     2    1     7.0    6.0    5      5    0 -   Voice of Resurgence
+     5    3     0.2    9.0   40      4    0 -   Vorinclex, Voice of Hunger
+     3    1    3.33    7.0   16      4    0 -   Blossoming Bogbeast
+     6    6    2.83   4.83    8      4    1 -   Fanatic of Rhonas
+     6    2     3.0    8.0   34      3    0 -   Craterhoof Behemoth
+     3    2    4.67    7.5    7      3    0 -   Archangel of Thune
+     3    3    1.67   3.67    4      3    0 -   Avacyn's Pilgrim
+     4    4    2.75    3.5    3      3    0 -   Path to Exile
+     6    6    4.17   5.17    3      3    1 -   Rhys the Redeemed
+     3    3     5.0    6.0    3      3    0 -   Soul Warden
+     3    3    0.33    8.0   21      2    0 -   Nykthos Paragon
+     4    3     0.5   3.67   17      2    0 -   Mondrak, Glory Dominus
+     3    0     6.0      -   11      2    0 !Random Omnipresence
+     2    2     0.0    5.5    9      2    0 -   Doubling Season
+     3    3     3.0   4.67    4      2    0 -   Parallel Lives
+     1    0     6.0      -    3      2    0 -   Crested Sunmare
+     2    2     2.0    4.0    3      2    0 -   Suture Priest
+     4    4     4.5   5.25    2      2    0 -   Birds of Paradise
+     4    3    3.75    3.0    2      2    1 -   Speaker of the Heavens
+     6    5    5.83    7.0    8      1    8 -   Elspeth, Storm Slayer
+     3    2    5.67    8.5    8      1    0 -   Hour of Reckoning
+     9    9    0.56   2.11    7      1    0 -   Nature's Lore
+     3    3     3.0    4.0    3      1    0 -   Elemental Bond
+     3    3    5.33   6.33    2      1    0 !Random Farseek
+     1    0     6.0      -    1      1    0 -   Aetherflux Reservoir
+     3    3     7.0   8.67    1      1    2 -   Cleric Class
+     1    1     5.0    6.0    1      1    0 -   Cultivate
+     1    1     7.0    8.0    1      1    0 -   Rootborn Defenses
+     3    2     6.0    4.0    1      1    0 -   Sol Ring
+    20   20    2.15    4.1   32      0    0 -   Plains (land)
+    16   16     1.5   3.25   26      0    0 -   Forest (land)
+     8    8    1.12   3.75   15      0    0 -   Overgrown Farmland (land)
+     5    5     0.6    3.8   12      0    0 -   Fortified Village (land)
+     5    4     4.0   6.25   11      0    0 !Random Yavimaya, Cradle of Growth (land)
+     6    6     1.5   3.33    7      0    0 -   Temple Garden (land)
+     4    4    2.25   4.25    6      0    7 -   Evendo, Waking Haven (land)
+     5    5     0.8    2.8    6      0    0 -   Gaea's Cradle (land)
+     7    6    3.57    4.0    5      0    0 -   Hushwood Verge (land)
+     5    5     0.4    2.2    5      0    0 -   Sungrass Prairie (land)
+     4    4    3.25    5.0    5      0    0 -   Temple of Plenty (land)
+     3    3    0.67   2.67    4      0    0 -   Command Tower (land)
+     8    8    4.62    5.5    4      0   11 -   Gavony Township (land)
+     1    1     0.0    4.0    3      0    0 -   Conclave Evangelist
+     5    5     4.6    5.4    3      0    0 -   Grove of the Guardian (land)
+     2    2     0.5    2.5    3      0    0 -   Sunpetal Grove (land)
+     4    4     5.5    6.5    3      0    4 -   Windswept Heath (land)
+     4    4    4.33    5.5    2      0    0 -   Bountiful Promenade (land)
+     7    7    3.86   4.57    2      0    0 -   Brushland (land)
+     2    2     8.0    8.5    1      0    0 -   Canopy Vista (land)
+     2    1     3.0    1.0    1      0    0 -   Krosan Verge (land)
+     2    2     1.0    2.0    1      0    0 -   Razorverge Thicket (land)
+     1    1     0.0    2.0    1      0    0 -   Restless Prairie (land)
+     6    0       -      -    0      0    9 -   Junk Token
+     6    6    2.17    2.5    0      0    0 -   Savannah (land)
+    20   20       -   4.05    0      0   28 14  Trostani, Selesnya's Voice
+
+What the AI answered when it considered the held cards (own turns; <phase>:<verdict> x times; no line = not reached that turn)
+  Shamanic Revelation: MAIN1:CantPlayAi x75, MAIN2:CantAfford x39, MAIN2:CantPlayAi x34, MAIN2:WillPlay x2
+  Heroic Intervention: other:CantPlayAi x186, MAIN1:CantPlayAi x28, MAIN2:CantPlayAi x27, MAIN1:CantAfford x1, other:WillPlay x1
+  Grand Crescendo: other:CantPlayAi x161, MAIN1:CantPlayAi x24, MAIN2:CantPlayAi x21
+  Sundering Growth: other:CantPlayAi x142, MAIN1:CantPlayAi x24, MAIN2:CantPlayAi x21, other:CantAfford x6, MAIN2:CantAfford x2, other:WillPlay x1
+  Ghalta and Mavren: MAIN1:CantPlayAi x20, MAIN2:CantAfford x20, MAIN1:CantAfford x4, MAIN2:WillPlay x1
+  Black Panther, Wakandan King: MAIN1:CantPlayAi x20, MAIN2:CantAfford x16, MAIN2:WillPlay x3
+  Second Harvest: other:CantPlayAi x112, MAIN1:CantPlayAi x18, MAIN2:CantPlayAi x18, other:WillPlay x2, other:CantAfford x1
+  Bloombrute: MAIN1:CantPlayAi x19, MAIN2:CantAfford x17, MAIN2:WillPlay x1
+  Song of the Worldsoul: MAIN1:CantPlayAi x40, MAIN2:CantAfford x36, MAIN2:WillPlay x2
+  Phyrexian Processor: MAIN1:CantPlayAi x31, MAIN2:CantAfford x28, MAIN2:WillPlay x2
+  Aura Shards: MAIN1:CantPlayAi x24, MAIN2:CantAfford x20, MAIN2:WillPlay x4
+  Mirari's Wake: MAIN1:CantPlayAi x38, MAIN2:CantAfford x34, MAIN2:WillPlay x3
+  Sakura-Tribe Elder: MAIN1:CantPlayAi x15, MAIN2:CantAfford x13, MAIN1:WillPlay x1, MAIN2:WillPlay x1
+  Halo Fountain: MAIN1:CantPlayAi x16, MAIN2:CantAfford x12, MAIN2:WillPlay x3
+  Growing Ranks: MAIN1:CantPlayAi x22, MAIN2:CantAfford x17, MAIN2:WillPlay x4
+  Kwia Vigorbloom: MAIN1:CantPlayAi x18, MAIN2:CantAfford x15
+  Resplendent Angel: MAIN1:CantPlayAi x21, MAIN2:CantAfford x17, MAIN2:WillPlay x4
+  Valkyrie Harbinger: MAIN1:CantPlayAi x19, MAIN2:CantAfford x16, MAIN2:WillPlay x2
+  Prosperous Innkeeper: MAIN1:CantPlayAi x12, MAIN2:CantAfford x11, MAIN1:WillPlay x1, MAIN2:WillPlay x1
+  Bramble Sovereign: MAIN1:CantPlayAi x13, MAIN2:CantAfford x11, MAIN2:WillPlay x3, MAIN1:CantAfford x2
+  Luminarch Ascension: MAIN1:CantPlayAi x14, MAIN2:CantAfford x12, MAIN2:WillPlay x2
+  Seedborn Muse: MAIN1:CantPlayAi x10, MAIN2:CantAfford x9
+  Skullclamp: MAIN2:CantAfford x7, MAIN1:CantAfford x5, MAIN1:CantPlayAi x4, MAIN1:WillPlay x3, MAIN2:WillPlay x2
+  Swords to Plowshares: other:CantPlayAi x41, MAIN1:CantPlayAi x7, MAIN2:CantPlayAi x6, other:CantAfford x3, MAIN1:WillPlay x2, MAIN2:CantAfford x1, other:WillPlay x1
+  Shalai, Voice of Plenty: MAIN1:CantPlayAi x24, MAIN2:CantAfford x20, MAIN2:WillPlay x3
+  Anointed Procession: MAIN1:CantAfford x13, MAIN2:CantAfford x13, MAIN1:WillPlay x4
+  Akroma's Will: other:CantPlayAi x72, MAIN1:CantPlayAi x12, MAIN2:CantPlayAi x12, other:WillPlay x2
+  Lathiel, the Bounteous Dawn: MAIN1:CantPlayAi x9, MAIN2:CantAfford x8, MAIN2:WillPlay x2
+  Idol of Oblivion: MAIN1:CantPlayAi x7, MAIN2:CantAfford x6, MAIN2:WillPlay x2
+  Boon Reflection: MAIN1:CantAfford x21, MAIN2:CantAfford x21, MAIN1:WillPlay x6
+  Garruk's Uprising: MAIN1:CantPlayAi x14, MAIN2:CantAfford x9, MAIN2:WillPlay x5
+  Break Down: other:CantPlayAi x36, other:CantAfford x8, MAIN1:CantPlayAi x6, MAIN2:CantPlayAi x5, other:WillPlay x5, MAIN1:CantAfford x1, MAIN2:CantAfford x1
+  Voice of Resurgence: MAIN1:CantPlayAi x6, MAIN2:CantAfford x5, MAIN2:WillPlay x1
+  Vorinclex, Voice of Hunger: MAIN1:CantPlayAi x43, MAIN2:CantAfford x40, MAIN2:WillPlay x2, MAIN1:CantAfford x1, MAIN1:WillPlay x1
+  Blossoming Bogbeast: MAIN1:CantPlayAi x17, MAIN2:CantAfford x15, MAIN2:WillPlay x1
+  Fanatic of Rhonas: MAIN1:CantPlayAi x13, MAIN2:CantAfford x8, MAIN2:WillPlay x5, MAIN1:WillPlay x1
+  Craterhoof Behemoth: MAIN1:CantAfford x34, MAIN2:CantAfford x34, MAIN1:WillPlay x2
+  Archangel of Thune: MAIN1:CantPlayAi x9, MAIN2:CantAfford x7, MAIN2:WillPlay x2
+  Avacyn's Pilgrim: MAIN1:CantPlayAi x6, MAIN2:CantAfford x4, MAIN2:WillPlay x2, MAIN1:WillPlay x1
+  Path to Exile: other:CantPlayAi x16, MAIN2:CantPlayAi x3, other:WillPlay x3, MAIN1:CantPlayAi x2, MAIN1:CantAfford x1, other:CantAfford x1
+  Rhys the Redeemed: MAIN1:CantPlayAi x8, MAIN2:WillPlay x6, MAIN2:CantAfford x3
+  Soul Warden: MAIN1:CantPlayAi x4, MAIN2:CantAfford x3, MAIN2:WillPlay x2, MAIN1:CantAfford x1, MAIN1:WillPlay x1
+  Nykthos Paragon: MAIN1:CantPlayAi x23, MAIN2:CantAfford x21, MAIN2:WillPlay x2, MAIN1:WillPlay x1
+  Mondrak, Glory Dominus: MAIN1:CantAfford x17, MAIN2:CantAfford x16, MAIN1:WillPlay x3
+  Omnipresence: MAIN2:CantAfford x12, MAIN1:CantPlayAi x11
+  Doubling Season: MAIN1:CantAfford x9, MAIN2:CantAfford x9, MAIN1:WillPlay x2
+  Parallel Lives: MAIN1:CantAfford x4, MAIN2:CantAfford x4, MAIN1:WillPlay x3
+  Crested Sunmare: MAIN1:CantAfford x3, MAIN2:CantAfford x3
+  Suture Priest: MAIN1:CantPlayAi x5, MAIN2:CantAfford x3, MAIN2:WillPlay x2
+  Birds of Paradise: MAIN1:CantPlayAi x7, MAIN2:WillPlay x4, MAIN2:CantAfford x3
+  Speaker of the Heavens: MAIN1:CantPlayAi x4, MAIN2:WillPlay x3, MAIN2:CantAfford x1
+  Elspeth, Storm Slayer: MAIN1:CantAfford x8, MAIN2:CantAfford x8, MAIN1:WillPlay x5
+  Hour of Reckoning: MAIN1:CantAfford x5, MAIN1:CantPlayAi x4, MAIN2:CantAfford x4, MAIN2:CantPlayAi x4, MAIN1:WillPlay x2
+  Nature's Lore: MAIN1:WillPlay x9, MAIN1:CantAfford x7, MAIN2:CantAfford x7
+  Elemental Bond: MAIN1:CantPlayAi x6, MAIN2:CantAfford x3, MAIN2:WillPlay x3
+  Farseek: MAIN1:WillPlay x3, MAIN2:CantAfford x2, MAIN1:CantAfford x1
+  Aetherflux Reservoir: MAIN1:CantPlayAi x1
+  Cleric Class: MAIN1:WillPlay x3, MAIN1:CantAfford x1, MAIN2:CantAfford x1
+  Cultivate: MAIN1:CantPlayAi x2, MAIN2:CantAfford x1, MAIN2:WillPlay x1
+  Rootborn Defenses: MAIN2:CantAfford x1, other:CantAfford x1, other:WillPlay x1
+  Sol Ring: MAIN1:CantPlayAi x3, MAIN2:WillPlay x2
+
+Drawn at least once but never cast or played (5):
+  Aetherflux Reservoir, Crested Sunmare, Kwia Vigorbloom, Omnipresence, Seedborn Muse
+
+In the list but never cast or played in any game (7, includes cards never drawn):
+  Aetherflux Reservoir, Crested Sunmare, Finale of Devastation, Kwia Vigorbloom, Llanowar Elves, Omnipresence, Seedborn Muse
+
+AI struggle markers in these logs (all decks):
+   44  Ezuri, Renegade Leader
+   22  Jeska's Will
+   14  Trostani, Selesnya's Voice
+   14  Muxus, Goblin Grandee
+
+Forge's own scripts say the AI cannot pilot this (All = cannot play it, Random = plays it poorly):
+  Farseek: AI:RemoveDeck:Random
+  Omnipresence: AI:RemoveDeck:Random
+  Phyrexian Processor: AI:RemoveDeck:All
+  Second Harvest: AI:RemoveDeck:Random
+  Yavimaya, Cradle of Growth: AI:RemoveDeck:Random

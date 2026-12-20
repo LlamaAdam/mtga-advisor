@@ -69,3 +69,57 @@ no head-to-head); read them only as context.
 - "Affordable" uses Forge's own mana estimate, which overcounts some
   producers, so the held-while-affordable column errs high.
 - Opponents are two fixture lists, not a Bracket 3 pool.
+
+## 2026-12-20 — the same three decks on the improved AI
+
+Re-run with the three adopted Forge AI fixes on every seat
+(`COMMANDER_BUILDER_FORGE_AI=1`: `engines`, `commander`, `paylife`) and
+the game clock raised from 120 s to 300 s; 24 games per deck, same filler
+seats as 2026-12-19. Reports: `flow_report_{current,batch1,target}_ai-fixes_2026-12-20.txt`
+(sim-flow jobs 156408101355, 156408101584, 156408101644 on commit d3f6884).
+Each cell is stock AI (2026-12-19) → fixed AI. 24 games per side: single
+rows move by chance; read the direction across all three decks.
+
+| | Current | Batch 1 | Target |
+|---|---|---|---|
+| Won – lost | 10–14 → 10–13 | 17–6 → 12–12 | 15–9 → 15–4 |
+| Commander first cast (turn) | 5.95 → 4.05 | 6.22 → 4.10 | 5.00 → 4.91 |
+| Commander cast (games of 24) | 20 → 20 | 18 → 20 | 20 → 23 |
+| Lands at turn 5 | 4.67 → 4.79 | 4.79 → 4.83 | 6.00 → 5.17 |
+| Lands at turn 6 | 5.30 → 5.45 | 5.33 → 5.35 | 6.78 → 6.09 |
+| Cards in hand, turn 9 | 2.0 → 3.73 | 3.79 → 2.93 | 2.47 → 3.2 |
+| Clogged turns (3+ spells held, none cast) | 18 → 31 | 22 → 15 | 30 → 21 |
+
+What changed:
+
+- **The commander comes down about two turns earlier on both of the
+  owner's lists** (turn ~6 → ~4). On the target list, which was already
+  casting it on turn 5, it barely moved. The stock AI's late Trostani was
+  the AI, not the decks; that gap between Current/Batch 1 and Target has
+  closed.
+- **The doublers are no longer the held cards.** Stock, Batch 1's
+  "held longest while affordable" list was Heroic Intervention,
+  Rootborn Defenses, Grand Crescendo, Anointed Procession, Parallel Lives.
+  Now it is Growing Ranks, Phyrexian Processor, Second Harvest,
+  Sakura-Tribe Elder, Archangel of Thune. Protection spells being held is
+  the AI keeping them for a threat, which is correct play.
+- **Never cast in any game:** Current still never casts Seedborn Muse
+  (and now also Aetherflux Reservoir, Crested Sunmare, Kwia Vigorbloom,
+  Omnipresence on few sightings); Batch 1 casts Second Harvest and
+  Phyrexian Processor now and never cast Bramble Sovereign and Heroic
+  Intervention; Target still never casts Utopia Sprawl / Wild Growth
+  (Forge flags both "AI:RemoveDeck:All") or Phyrexian Processor.
+- **Lands:** the owner's two lists are unchanged (the AI fixes do not
+  touch land play). The target list read 0.8 of a land lower at turn 5
+  than on 2026-12-19; with 24 games and a different clock that is most
+  likely sample noise, and it now sits where the offline goldfish model
+  put it (5.19).
+- **Current's hand at turn 9** is fuller (2.0 → 3.7) because it spends
+  mana on the commander earlier and holds more cards it cannot use: its
+  clogged turns rose 18 → 31. The "runs out of cards by turn 9" finding
+  of 2026-12-19 does not hold on the improved AI; "holds cards it cannot
+  cast" does.
+- **Win–loss:** Batch 1 fell 17–6 → 12–12, Target rose 15–9 → 15–4,
+  Current is flat. With the fixes on every seat the opponents improve as
+  well, and 24 games cannot separate these; the seeded 48-game arms
+  (`forge-patches/README.md`) are the evidence for the fixes, not this.
