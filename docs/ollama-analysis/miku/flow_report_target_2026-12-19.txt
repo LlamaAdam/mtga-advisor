@@ -1,0 +1,197 @@
+batch 1: returncode=0 timed_out=False flow_lines=259 sec=368
+batch 2: returncode=0 timed_out=False flow_lines=275 sec=302
+batch 3: returncode=0 timed_out=False flow_lines=278 sec=215
+== FLOW REPORT BEGIN
+Flow report — Ai(1)-[REF] Trostani Big Token Target [B3]
+games: 24 (24 complete)   wins: 15   losses: 9   avg own turns: 9.17   source: stock log + Flow lines
+lost because: life total reached 0 x9
+mulligans: 7 game(s); kept hand sizes [7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 6, 7, 7, 7, 7, 7, 6, 7, 6, 7, 7, 7]
+
+Where it stalls
+  - Turn 3: land drop missed in 2 of 24 game(s) (no land in hand).
+  - Turn 4: land drop missed in 8 of 24 game(s) (no land in hand).
+  - Turn 5: land drop missed in 8 of 24 game(s) (no land in hand).
+  - Dead turns (no land, no spell, no ability): 1 of 220 turns (0.5%).
+  - Clogged hand (3+ spells held, none cast): 30 turn(s); 13 because nothing in hand was affordable.
+  - Mana left unused, average per turn: T6: 2.35, T7: 3.38, T8: 3.58, T9: 4.53, T10: 5.67, T11: 6.5, T12: 13.33.
+  - Commander first cast on turn 5.0 on average (20 of 24 game(s)).
+  - Held longest while affordable: Utopia Sprawl (31 turns), Wild Growth (30 turns), Rootborn Defenses (26 turns), Phyrexian Processor (26 turns), Entreat the Angels (25 turns).
+  - Drawn but never cast or played in any game: 7 card(s) — Blossoming Bogbeast, Clever Concealment, Garruk's Uprising, Idol of Oblivion, Phyrexian Processor, Utopia Sprawl, Wild Growth.
+  - Forge's own scripts flag these as badly piloted by its AI: Angelic Accord (Random), Circuitous Route (Random), Farseek (Random), Phyrexian Processor (All), Serra Ascendant (Random), Utopia Sprawl (All), Wild Growth (All).
+
+By turn (the deck's own turns)
+  turn games land%  missed(held) lands spells dead%  spent unused hand
+     1    24 100.0         0(0)   1.0   0.42   0.0   0.42   0.58 6.46
+     2    24 100.0         0(0)  2.58   0.71   0.0   1.46   0.54 5.67
+     3    24  91.7         2(0)  3.88    1.0   0.0    3.0   0.79 5.12
+     4    24  66.7         8(0)  4.96   1.29   0.0   4.21   0.83 4.33
+     5    24  66.7         8(0)   6.0   1.42   0.0   5.42   0.92 3.54
+     6    23  56.5        10(0)  6.78   1.48   0.0    5.7   2.35 2.91
+     7    21  57.1         9(0)  7.38   0.81   0.0   4.43   3.38 2.76
+     8    19  68.4         6(0)  8.21   1.05   0.0   5.37   3.58 2.53
+     9    17  47.1         9(0)  8.59   0.88   0.0   4.65   4.53 2.47
+    10    12  33.3         8(0)  8.83   0.33   8.3   3.67   5.67 2.67
+    11     4  50.0         2(0) 11.25   0.75   0.0   5.75    6.5  2.0
+    12     3  33.3         2(0) 12.67    0.0   0.0    3.0  13.33 1.67
+
+First turn each mana value was cast (average over games that cast one)
+  MV1: T1.93 (14g)   MV2: T3.27 (22g)   MV3: T6.0 (15g)   MV4: T3.79 (24g)   MV5: T5.14 (14g)   MV6: T6.43 (7g)   MV7+: T6.29 (7g)
+
+Per game
+  game 1: 10 turns, 12 spells cast, 6 lands played, cards seen 14
+  game 2: 9 turns, 12 spells cast, 6 lands played, cards seen 23
+  game 3: 7 turns, 8 spells cast, 3 lands played, cards seen 14
+  game 4: 10 turns, 7 spells cast, 9 lands played, cards seen 15
+  game 5: 10 turns, 11 spells cast, 4 lands played, cards seen 17
+  game 6: 8 turns, 5 spells cast, 8 lands played, cards seen 13
+  game 7: 11 turns, 11 spells cast, 7 lands played, cards seen 17
+  game 8: 5 turns, 5 spells cast, 4 lands played, cards seen 10
+  game 1: 10 turns, 9 spells cast, 6 lands played, cards seen 15
+  game 2: 13 turns, 9 spells cast, 11 lands played, cards seen 11
+  game 3: 7 turns, 8 spells cast, 7 lands played, cards seen 10
+  game 4: 8 turns, 9 spells cast, 7 lands played, cards seen 14
+  game 5: 9 turns, 10 spells cast, 9 lands played, cards seen 12
+  game 6: 10 turns, 9 spells cast, 5 lands played, cards seen 14
+  game 7: 6 turns, 6 spells cast, 6 lands played, cards seen 10
+  game 8: 12 turns, 15 spells cast, 8 lands played, cards seen 21
+  game 1: 9 turns, 6 spells cast, 6 lands played, cards seen 15
+  game 2: 10 turns, 8 spells cast, 8 lands played, cards seen 14
+  game 3: 9 turns, 9 spells cast, 7 lands played, cards seen 12
+  game 4: 9 turns, 7 spells cast, 5 lands played, cards seen 14
+  game 5: 10 turns, 12 spells cast, 4 lands played, cards seen 16
+  game 6: 6 turns, 6 spells cast, 5 lands played, cards seen 12
+  game 7: 10 turns, 10 spells cast, 5 lands played, cards seen 16
+  game 8: 12 turns, 11 spells cast, 10 lands played, cards seen 13
+
+Clogged turns
+  game 4 turn 9: hand 3 (3 spells), 9 lands — 6 mana left unused with a castable spell in hand (pilot held it, or colours did not line up)
+  game 4 turn 10: hand 3 (3 spells), 10 lands — 7 mana left unused with a castable spell in hand (pilot held it, or colours did not line up)
+  game 5 turn 9: hand 3 (3 spells), 6 lands — 3 mana left unused with a castable spell in hand (pilot held it, or colours did not line up)
+  game 5 turn 10: hand 3 (3 spells), 7 lands — 4 mana left unused with a castable spell in hand (pilot held it, or colours did not line up)
+  game 6 turn 2: hand 7 (3 spells), 2 lands — cheapest spell in hand costs 4, only 2 mana available
+  game 6 turn 3: hand 7 (4 spells), 3 lands — cheapest spell in hand costs 4, only 3 mana available
+  game 6 turn 8: hand 3 (3 spells), 9 lands — 9 mana left unused with a castable spell in hand (pilot held it, or colours did not line up)
+  game 7 turn 1: hand 7 (4 spells), 1 lands — cheapest spell in hand costs 4, only 1 mana available
+  game 7 turn 3: hand 6 (5 spells), 3 lands — cheapest spell in hand costs 4, only 3 mana available
+  game 8 turn 2: hand 5 (3 spells), 2 lands — cheapest spell in hand costs 4, only 2 mana available
+  game 1 turn 1: hand 7 (5 spells), 1 lands — cheapest spell in hand costs 3, only 1 mana available
+  game 1 turn 7: hand 3 (3 spells), 5 lands — 3 mana left unused with a castable spell in hand (pilot held it, or colours did not line up)
+  game 1 turn 10: hand 3 (3 spells), 7 lands — 5 mana left unused with a castable spell in hand (pilot held it, or colours did not line up)
+  game 3 turn 1: hand 7 (4 spells), 1 lands — cheapest spell in hand costs 2, only 1 mana available
+  game 5 turn 1: hand 6 (4 spells), 1 lands — cheapest spell in hand costs 2, only 1 mana available
+  game 6 turn 9: hand 3 (3 spells), 7 lands — 4 mana left unused with a castable spell in hand (pilot held it, or colours did not line up)
+  game 6 turn 10: hand 4 (4 spells), 7 lands — 4 mana left unused with a castable spell in hand (pilot held it, or colours did not line up)
+  game 7 turn 1: hand 7 (3 spells), 1 lands — cheapest spell in hand costs 2, only 1 mana available
+  game 8 turn 12: hand 3 (3 spells), 10 lands — 7 mana left unused with a castable spell in hand (pilot held it, or colours did not line up)
+  game 1 turn 2: hand 6 (6 spells), 2 lands — cheapest spell in hand costs 3, only 2 mana available
+  game 1 turn 3: hand 6 (6 spells), 3 lands — 3 mana left unused with a castable spell in hand (pilot held it, or colours did not line up)
+  game 1 turn 8: hand 6 (6 spells), 7 lands — 3 mana left unused with a castable spell in hand (pilot held it, or colours did not line up)
+  game 3 turn 9: hand 3 (3 spells), 11 lands — 8 mana left unused with a castable spell in hand (pilot held it, or colours did not line up)
+  game 4 turn 1: hand 7 (6 spells), 1 lands — cheapest spell in hand costs 2, only 1 mana available
+  game 4 turn 2: hand 7 (7 spells), 2 lands — 2 mana left unused with a castable spell in hand (pilot held it, or colours did not line up)
+  game 5 turn 10: hand 3 (3 spells), 9 lands — 6 mana left unused with a castable spell in hand (pilot held it, or colours did not line up)
+  game 6 turn 1: hand 7 (5 spells), 1 lands — cheapest spell in hand costs 2, only 1 mana available
+  game 7 turn 7: hand 3 (3 spells), 6 lands — 4 mana left unused with a castable spell in hand (pilot held it, or colours did not line up)
+  game 8 turn 2: hand 6 (3 spells), 2 lands — cheapest spell in hand costs 3, only 2 mana available
+  game 8 turn 3: hand 6 (4 spells), 3 lands — 3 mana left unused with a castable spell in hand (pilot held it, or colours did not line up)
+
+Cards (sorted by turns held while affordable; AI = struggle markers / script flag)
+  seen cast  T.seen T.cast held afford uses AI  card
+     5    0     3.4      -   31     31    0 !All Utopia Sprawl
+     4    0    0.75      -   30     30    0 !All Wild Growth
+     5    5     1.2    7.4   30     26    0 -   Rootborn Defenses
+     5    0     4.6      -   29     26    0 !All Phyrexian Processor
+     5    1     1.2    4.0   31     25    0 -   Entreat the Angels
+     6    3     4.5    7.0   24     22    1 -   The Book of Exalted Deeds
+     3    0     3.0      -   24     19    0 -   Clever Concealment
+     5    4     3.4   7.25   21     17    5 -   Ajani, Strength of the Pride
+     5    3     0.0   4.67   28     15    9 -   Serra the Benevolent
+     7    4    5.71   7.75   20     15    0 -   Advent of the Wurm
+     8    2    7.25    7.0   17     15    0 -   Ghalta and Mavren
+     5    3     1.6   5.67   23     13    1 -   Aetherflux Reservoir
+     4    2     5.0    7.5   14     13    0 -   Elemental Bond
+     4    2    2.75    4.5   14     11    0 -   Aura Shards
+     6    4     3.0   6.75   28     10    0 -   Valkyrie Harbinger
+     4    4     0.5   6.25   20     10    0 -   Nesting Dovehawk
+     6    5     5.5    7.0   12     10    0 -   Eladamri's Call
+     4    2     5.0    7.0   15      9    0 -   Conclave Evangelist
+     3    1     6.0    8.0   10      9    0 -   Flawless Maneuver
+     7    6    3.86   4.67   11      8    6 -   Sakura-Tribe Elder
+     4    4    5.25   7.75    9      8    0 -   Righteous Valkyrie
+     6    5    3.33    5.4   15      7    0 -   Herald of the Host
+     4    4    2.25   6.25   13      7    0 !Random Angelic Accord
+     4    1    3.25    4.0   12      7    0 -   Anointed Procession
+     3    2    2.33    5.5   11      7    0 -   Akroma's Will
+     3    3    2.33    6.0    9      7    0 -   Luminarch Ascension
+     3    1    4.33    5.0   13      6    0 -   Nykthos Paragon
+     4    3    3.25   4.33   10      6    0 -   Crested Sunmare
+     3    3     5.0   7.33    7      6    0 -   Battle Angels of Tyr
+     9    8    3.56   5.25   14      5    0 -   Accomplished Alchemist
+     2    1     1.0    4.0    9      5    0 -   Doubling Season
+     3    0    5.33      -    5      5    0 -   Idol of Oblivion
+     7    7    2.29   3.43    6      4    0 -   Rampant Growth
+     3    2    4.67    5.0    5      4    0 -   Arcane Signet
+     3    2    6.33    7.0    5      4    0 -   Parallel Lives
+     5    5     2.4    3.4    4      4    0 -   Birds of Paradise
+     3    1    3.67    6.0   10      3    1 -   Garruk, Curse Breaker
+     4    4    4.25   5.75    5      3    0 -   Tocasia's Welcome
+     2    2     5.0    7.5    4      3    0 -   Dance of the Tumbleweeds
+     2    2     0.0    3.0    4      3    1 -   Fanatic of Rhonas
+     1    0     5.0      -    3      3    0 -   Garruk's Uprising
+     4    3    5.75   5.67    3      3    0 -   Ocelot Pride
+     3    3    4.33   5.33    3      3    4 -   Speaker of the Heavens
+     1    0     2.0      -    4      2    0 -   Blossoming Bogbeast
+     3    2    8.33    7.0    2      2    0 -   Cultivate
+     3    2    7.67    8.0    2      2    0 !Random Serra Ascendant
+     4    4     5.5    6.0    2      2    0 -   Sundering Growth
+     4    4     3.5   4.25    2      2    0 -   Swords to Plowshares
+     5    4     1.8    6.5   24      1    0 -   Ob Nixilis, the Ascended
+     4    2    3.25    6.5   14      1    0 -   Kwia Vigorbloom
+     6    6    2.33    4.5   10      1    0 !Random Circuitous Route
+     5    5     1.6    3.8    8      1    0 -   Terramorph
+     8    8    1.75   2.88    5      1    0 -   Nature's Lore
+     3    3     2.0   3.67    3      1    0 -   Shared Roots
+     5    5     5.2    5.8    2      1    0 !Random Farseek
+     3    3     5.0   5.33    1      1    0 -   Path to Exile
+    22   22    0.82   2.41   70      0    0 -   Plains (land)
+    23   23    0.96   2.39   60      0    0 -   Forest (land)
+     4    4    2.25    6.5   14      0    4 -   Fabled Passage (land)
+     6    6    0.83   3.17    9      0    0 -   Canopy Vista (land)
+     1    1     1.0    8.0    7      0    0 -   Angel of Sanctions
+     4    4     1.5   2.75    3      0    0 -   Sunpetal Grove (land)
+     4    4     4.0   4.75    2      0    0 -   Exalted Sunborn
+     2    2     3.5    5.0    2      0    0 -   Mondrak, Glory Dominus
+     1    1     0.0    3.0    2      0    0 -   Overgrown Farmland (land)
+     4    4    1.25    2.0    1      0    0 -   Brushland (land)
+     5    5     3.6    4.2    1      0    0 -   Hushwood Verge (land)
+     4    4     3.0   3.75    1      0    0 -   Razorverge Thicket (land)
+     2    2     3.5    5.5    1      0    0 -   Starnheim Unleashed
+     3    3    2.67   3.67    1      0    0 -   Temple Garden (land)
+     1    1     5.0    5.0    0      0    0 -   Command Tower (land)
+     3    3    4.33   4.33    0      0    0 -   Grove of the Guardian (land)
+     1    1     6.0    6.0    0      0    1 -   Resplendent Angel
+     6    6    0.17    1.0    0      0    0 -   Rhys the Redeemed
+     3    3    2.33   2.67    0      0    0 -   Sol Ring
+    20   20       -    5.0    0      0   54 2   Trostani, Selesnya's Voice
+     3    3     4.0   4.33    0      0    0 -   Wooded Bastion (land)
+
+Drawn at least once but never cast or played (7):
+  Blossoming Bogbeast, Clever Concealment, Garruk's Uprising, Idol of Oblivion, Phyrexian Processor, Utopia Sprawl, Wild Growth
+
+In the list but never cast or played in any game (10, includes cards never drawn):
+  Blossoming Bogbeast, Clever Concealment, Emeria's Call // Emeria, Shattered Skyclave, Garruk's Uprising, Idol of Oblivion, Ojer Taq, Deepest Foundation // Temple of Civilization, Phyrexian Processor, Utopia Sprawl, Wild Growth, Witch Enchanter // Witch-Blessed Meadow
+
+AI struggle markers in these logs (all decks):
+   11  Ezuri, Renegade Leader
+    6  Muxus, Goblin Grandee
+    2  Trostani, Selesnya's Voice
+
+Forge's own scripts say the AI cannot pilot this (All = cannot play it, Random = plays it poorly):
+  Angelic Accord: AI:RemoveDeck:Random
+  Circuitous Route: AI:RemoveDeck:Random
+  Farseek: AI:RemoveDeck:Random
+  Phyrexian Processor: AI:RemoveDeck:All
+  Serra Ascendant: AI:RemoveDeck:Random
+  Utopia Sprawl: AI:RemoveDeck:All
+  Wild Growth: AI:RemoveDeck:All
+== FLOW REPORT END
